@@ -1,0 +1,6 @@
+{
+  "name": "SONY Collections — Ladies Fashion Tailor's",
+  "description": "Exclusive ladies boutique and bespoke tailoring in Kukatpally, Hyderabad — bridal blouses, designer lehengas, ethnic suits, and intricate maggam works.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
